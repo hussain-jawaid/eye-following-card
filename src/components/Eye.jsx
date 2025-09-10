@@ -32,7 +32,7 @@ function Eye({ mouseX, mouseY }) {
       className="relative aspect-square flex-1 overflow-hidden rounded-full bg-white"
     >
       <div
-        className="absolute top-1/2 left-1/2 size-20 rounded-full bg-black"
+        className="absolute top-1/2 left-1/2 size-20 rounded-full bg-black transition-all duration-75"
         style={{
           transform: `translate(-50%, -50%) translate(${offset.x}px, ${offset.y}px)`,
         }}
